@@ -1,0 +1,88 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]:
+        - generic [ref=e7]: "6"
+        - generic [ref=e9]: m
+        - generic [ref=e10]: e
+        - generic [ref=e11]: s
+        - generic [ref=e12]: e
+        - generic [ref=e13]: s
+        - generic [ref=e15]: o
+        - generic [ref=e16]: r
+        - generic [ref=e17]: b
+        - generic [ref=e18]: i
+        - generic [ref=e19]: t
+        - generic [ref=e20]: a
+        - generic [ref=e21]: "n"
+        - generic [ref=e22]: d
+        - generic [ref=e23]: o
+        - generic [ref=e25]: v
+        - generic [ref=e26]: o
+        - generic [ref=e27]: c
+        - generic [ref=e28]: ê
+      - paragraph [ref=e29]: desde 25/12/2025
+      - button "começar a viagem" [ref=e30] [cursor=pointer]:
+        - generic [ref=e31]: começar a viagem
+        - generic [ref=e32]: →
+      - generic [ref=e33]: ↓
+    - paragraph [ref=e35]: Em algum lugar entre um Natal e o agora, você virou o centro da minha órbita.
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - paragraph [ref=e38]: a viagem
+        - heading "pelos nossos planetas" [level=2] [ref=e39]
+      - generic [ref=e40]:
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: em breve
+          - heading "A praia" [level=3] [ref=e49]
+          - img "A praia" [ref=e52]
+          - paragraph [ref=e53]: Quando a gente se viu pela primeira vez, na praia.
+        - generic [ref=e60]:
+          - paragraph [ref=e61]: em breve
+          - heading "A travessia" [level=3] [ref=e62]
+          - img "A travessia" [ref=e65]
+          - paragraph [ref=e66]: Quando ele saiu de Curitiba e foi até São Mateus do Sul só pra me ver.
+        - generic [ref=e73]:
+          - paragraph [ref=e74]: em breve
+          - heading "Finalmente juntos" [level=3] [ref=e75]
+          - img "Finalmente juntos" [ref=e78]
+          - paragraph [ref=e79]: Quando eu me mudei pra Curitiba e dormimos pertinho um do outro pela primeira vez.
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - paragraph [ref=e82]: memórias
+        - heading "flutuando no nosso céu" [level=2] [ref=e83]
+        - paragraph [ref=e84]: passe o mouse numa foto para ver de perto
+      - generic [ref=e85]:
+        - generic [ref=e88] [cursor=pointer]:
+          - img "o primeiro sorriso" [ref=e91]
+          - generic: o primeiro sorriso
+        - generic [ref=e94] [cursor=pointer]:
+          - img "nós dois" [ref=e97]
+          - generic: nós dois
+        - generic [ref=e100] [cursor=pointer]:
+          - img "um dia qualquer (e perfeito)" [ref=e103]
+          - generic: um dia qualquer (e perfeito)
+        - generic [ref=e106] [cursor=pointer]:
+          - img "a viagem" [ref=e109]
+          - generic: a viagem
+        - generic [ref=e112] [cursor=pointer]:
+          - img "do seu lado" [ref=e115]
+          - generic: do seu lado
+        - generic [ref=e118] [cursor=pointer]:
+          - img "pra sempre começar" [ref=e121]
+          - generic: pra sempre começar
+    - generic [ref=e123]:
+      - paragraph [ref=e124]: Há seis meses, você virou o meu lugar favorito no mundo.
+      - paragraph [ref=e125]: Lembro da praia — do jeito que meu coração disparou quando te vi pela primeira vez.
+      - paragraph [ref=e126]: Lembro de você saindo de Curitiba, atravessando o caminho só pra ficar perto de mim. Naquele dia, eu soube.
+      - paragraph [ref=e127]: E agora acordo do seu lado, e tudo finalmente faz sentido.
+      - paragraph [ref=e128]: A distância foi só o trajeto até aqui.
+      - paragraph [ref=e129]: Você é a minha constelação favorita — e eu quero te orbitar por muito, muito mais tempo.
+      - paragraph [ref=e130]: Feliz seis meses, meu amor.
+    - generic [ref=e133]:
+      - paragraph [ref=e134]: onde tudo começou
+      - generic [ref=e135]: ♥
+      - button "reiniciar a viagem" [ref=e136] [cursor=pointer]:
+        - generic [ref=e137]: reiniciar a viagem
+        - generic [ref=e138]: →
+  - alert [ref=e139]

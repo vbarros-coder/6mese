@@ -1,0 +1,21 @@
+Coloque as fotos do site nesta pasta (/public/photos/), com EXATAMENTE estes nomes.
+Enquanto um arquivo não existir, o site mostra um placeholder rotulado no lugar.
+
+TIMELINE (a viagem pelos planetas):
+  timeline-01.jpg   -> "A praia"
+  timeline-02.jpg   -> "A travessia"
+  timeline-03.jpg   -> "Finalmente juntos"
+
+GALERIA (memórias flutuantes):
+  gallery-01.jpg
+  gallery-02.jpg
+  gallery-03.jpg
+  gallery-04.jpg
+  gallery-05.jpg
+  gallery-06.jpg
+
+Dicas:
+- Pode ser .jpg ou .png, mas o NOME precisa bater com o que está em src/data/memories.ts
+  (se usar .png, troque a extensão lá também).
+- Fotos na vertical (retrato) ficam melhores na galeria; a timeline aceita qualquer formato.
+- Pode apagar este arquivo .txt depois — ele não afeta o site.

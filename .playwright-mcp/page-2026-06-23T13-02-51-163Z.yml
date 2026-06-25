@@ -1,0 +1,115 @@
+- main [ref=e2]:
+  - generic [ref=e4]:
+    - heading "Victor&Lucas" [level=1] [ref=e5]
+    - paragraph [ref=e6]:
+      - generic [ref=e7]: "6"
+      - generic [ref=e9]: m
+      - generic [ref=e10]: e
+      - generic [ref=e11]: s
+      - generic [ref=e12]: e
+      - generic [ref=e13]: s
+      - generic [ref=e15]: o
+      - generic [ref=e16]: r
+      - generic [ref=e17]: b
+      - generic [ref=e18]: i
+      - generic [ref=e19]: t
+      - generic [ref=e20]: a
+      - generic [ref=e21]: "n"
+      - generic [ref=e22]: d
+      - generic [ref=e23]: o
+      - generic [ref=e25]: v
+      - generic [ref=e26]: o
+      - generic [ref=e27]: c
+      - generic [ref=e28]: ê
+    - paragraph [ref=e29]: desde 25/12/2025
+    - button "começar a viagem" [ref=e30] [cursor=pointer]:
+      - generic [ref=e31]: começar a viagem
+      - generic [ref=e32]: →
+    - generic [ref=e33]: ↓
+  - paragraph [ref=e35]: Em algum lugar entre um Natal e o agora, você virou o centro da minha órbita.
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - paragraph [ref=e38]: a viagem
+      - heading "pelos nossos planetas" [level=2] [ref=e39]
+    - generic [ref=e40]:
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: em breve
+        - heading "A praia" [level=3] [ref=e49]
+        - generic [ref=e52]:
+          - generic [ref=e53]: ✦
+          - generic [ref=e54]: foto aqui
+          - code [ref=e55]: timeline-01.jpg
+        - paragraph [ref=e56]: Quando a gente se viu pela primeira vez, na praia.
+      - generic [ref=e63]:
+        - paragraph [ref=e64]: em breve
+        - heading "A travessia" [level=3] [ref=e65]
+        - generic [ref=e68]:
+          - generic [ref=e69]: ✦
+          - generic [ref=e70]: foto aqui
+          - code [ref=e71]: timeline-02.jpg
+        - paragraph [ref=e72]: Quando ele saiu de Curitiba e foi até São Mateus do Sul só pra me ver.
+      - generic [ref=e79]:
+        - paragraph [ref=e80]: em breve
+        - heading "Finalmente juntos" [level=3] [ref=e81]
+        - generic [ref=e84]:
+          - generic [ref=e85]: ✦
+          - generic [ref=e86]: foto aqui
+          - code [ref=e87]: timeline-03.jpg
+        - paragraph [ref=e88]: Quando eu me mudei pra Curitiba e dormimos pertinho um do outro pela primeira vez.
+  - generic [ref=e89]:
+    - generic [ref=e90]:
+      - paragraph [ref=e91]: memórias
+      - heading "flutuando no nosso céu" [level=2] [ref=e92]
+      - paragraph [ref=e93]: passe o mouse numa foto para ver de perto
+    - generic [ref=e94]:
+      - generic [ref=e97] [cursor=pointer]:
+        - generic [ref=e100]:
+          - generic [ref=e101]: ✦
+          - generic [ref=e102]: foto aqui
+          - code [ref=e103]: gallery-01.jpg
+        - generic: o primeiro sorriso
+      - generic [ref=e106] [cursor=pointer]:
+        - generic [ref=e109]:
+          - generic [ref=e110]: ✦
+          - generic [ref=e111]: foto aqui
+          - code [ref=e112]: gallery-02.jpg
+        - generic: nós dois
+      - generic [ref=e115] [cursor=pointer]:
+        - generic [ref=e118]:
+          - generic [ref=e119]: ✦
+          - generic [ref=e120]: foto aqui
+          - code [ref=e121]: gallery-03.jpg
+        - generic: um dia qualquer (e perfeito)
+      - generic [ref=e124] [cursor=pointer]:
+        - generic [ref=e127]:
+          - generic [ref=e128]: ✦
+          - generic [ref=e129]: foto aqui
+          - code [ref=e130]: gallery-04.jpg
+        - generic: a viagem
+      - generic [ref=e133] [cursor=pointer]:
+        - generic [ref=e136]:
+          - generic [ref=e137]: ✦
+          - generic [ref=e138]: foto aqui
+          - code [ref=e139]: gallery-05.jpg
+        - generic: do seu lado
+      - generic [ref=e142] [cursor=pointer]:
+        - generic [ref=e145]:
+          - generic [ref=e146]: ✦
+          - generic [ref=e147]: foto aqui
+          - code [ref=e148]: gallery-06.jpg
+        - generic: pra sempre começar
+  - generic [ref=e150]:
+    - paragraph [ref=e151]: Há seis meses, você virou o meu lugar favorito no mundo.
+    - paragraph [ref=e152]: Lembro da praia — do jeito que meu coração disparou quando te vi pela primeira vez.
+    - paragraph [ref=e153]: Lembro de você saindo de Curitiba, atravessando o caminho só pra ficar perto de mim. Naquele dia, eu soube.
+    - paragraph [ref=e154]: E agora acordo do seu lado, e tudo finalmente faz sentido.
+    - paragraph [ref=e155]: A distância foi só o trajeto até aqui.
+    - paragraph [ref=e156]: Você é a minha constelação favorita — e eu quero te orbitar por muito, muito mais tempo.
+    - paragraph [ref=e157]: Feliz seis meses, meu amor.
+  - generic [ref=e159]:
+    - paragraph [ref=e160]: onde tudo começou
+    - paragraph [ref=e161]: 25 . 12 . 2025
+    - generic [ref=e162]: ♥
+    - button "reiniciar a viagem" [ref=e163] [cursor=pointer]:
+      - generic [ref=e164]: reiniciar a viagem
+      - generic [ref=e165]: →
